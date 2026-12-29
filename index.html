@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>拾得｜舞鶴の農家民宿</title>
+<meta name="description" content="拾得（じっとく）は、京都府舞鶴市西方寺にある農家民宿です。猟師の清水祐輔が、獣肉処理施設「寒山」とともに夫婦で営んでいます。狩猟体験や里山体験の宿泊、鹿肉などのジビエのことは、メールでお気軽にお問い合わせください。">
+<meta property="og:title" content="拾得｜舞鶴の農家民宿">
+<meta property="og:description" content="山を食べて、山に眠る。舞鶴市西方寺にある、猟師の宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1508515563470-8b143ce8087d?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.8&amp;fp-y=0.5&amp;fp-z=1.6">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b2c2a'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23ffffff' font-family='serif'%3E拾%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "拾得",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "624-0118",
+    "addressRegion": "京都府",
+    "addressLocality": "舞鶴市",
+    "streetAddress": "西方寺780"
+  },
+  "email": "jittoku.inn@gmail.com"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ---------- 設計値 ---------- */
+:root{
+  /* 色：現行サイトの墨色（濃淡）＋霧の白＋火の色（ボタンのみ） */
+  --color-ink:#2b2c2a;
+  --color-night:#171716;
+  --color-mist:#eeefec;
+  --color-white:#fff;
+  --color-text:#2b2c2a;
+  --color-text-sub:#545454;
+  --color-on-dark-sub:#c9cac6;
+  --color-line:#c4c6c1;
+  --color-line-dark:#4c4d4a;
+  --color-accent:#9a3f24;
+  --color-accent-hover:#7e301a;
+  /* フォント */
+  --font-heading:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --font-body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --size-xl:44px;
+  --size-l:32px;
+  --size-h2:26px;
+  --size-h3:20px;
+  --size-body:16px;
+  --size-note:12px;
+  /* 余白・角丸 */
+  --gutter:20px;
+  --section:96px;
+  --radius:0;
+  --bar:56px;
+  --photo-tone:saturate(.8) contrast(1.05);
+}
+@media (min-width:768px){
+  :root{--size-xl:56px;--size-l:40px;--size-h2:32px;--size-h3:24px;--gutter:40px;--section:120px}
+}
+
+/* ---------- 基本 ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-white);color:var(--color-text);font:400 var(--size-body)/1.8 var(--font-body);overflow-wrap:anywhere;line-break:strict}
+h1,h2,h3,p,dl,dd,address{margin:0;padding:0;font-style:normal}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover;background:var(--color-text-sub);filter:var(--photo-tone)}
+h1,h2,h3{font-family:var(--font-heading);font-weight:500;line-height:1.4;letter-spacing:.08em}
+h2{font-size:var(--size-h2)}
+h3{font-size:var(--size-h3)}
+p,dd{text-wrap:pretty;word-break:auto-phrase}
+.phrase{display:inline-block}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.container{width:100%;max-width:1100px;margin-inline:auto;padding-inline:var(--gutter)}
+.section{position:relative;padding-block:var(--section)}
+.section-white{background:var(--color-white)}
+.section-mist{background:var(--color-mist)}
+.section-ink{background:var(--color-ink);color:#fff}
+.section-head{margin-bottom:56px}
+.sub-label{margin-bottom:16px;font-size:var(--size-note);font-weight:500;letter-spacing:.28em;color:var(--color-text-sub)}
+.section-ink .sub-label,.kanzan .sub-label{color:var(--color-on-dark-sub)}
+.sign{writing-mode:vertical-rl;font-family:var(--font-heading);font-weight:500;line-height:1;letter-spacing:.12em;font-size:88px}
+@media (min-width:1024px){.sign{font-size:144px}}
+
+/* ---------- ボタン ---------- */
+.button{display:flex;align-items:center;justify-content:center;gap:16px;min-height:56px;padding:8px 24px;border-radius:var(--radius);background:var(--color-accent);color:#fff;font-weight:500;letter-spacing:.08em;text-decoration:none;transition:background-color .2s}
+.button::after{content:"";width:24px;height:1px;background:currentColor}
+.button:hover{background:var(--color-accent-hover)}
+@media (min-width:768px){.button{display:inline-flex;min-width:320px;min-height:64px}}
+
+/* ---------- ヘッダー ---------- */
+.site-header{position:absolute;inset:0 0 auto;z-index:2;padding-top:env(safe-area-inset-top)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:none}
+.brand{font-family:var(--font-heading);font-weight:500;font-size:20px;letter-spacing:.2em}
+.header-mail{display:inline-flex;align-items:center;min-height:44px;font-size:13px;letter-spacing:.04em;text-underline-offset:8px;text-decoration-thickness:1px}
+@media (min-width:1024px){.site-header .container{height:88px;padding-inline:64px}.brand{font-size:24px}.header-mail{font-size:15px}}
+
+/* ---------- ファーストビュー：霧の白に、墨の縦書き ---------- */
+.hero{position:relative;display:flex;min-height:100vh;min-height:100svh;overflow:hidden;background:var(--color-mist)}
+.hero-photo{position:absolute;inset:0;isolation:isolate}
+.hero-photo img{object-position:46% 50%;background:var(--color-mist);animation:slow-zoom 20s ease-out both;transform-origin:50% 100%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#fff 0,rgba(255,255,255,.72) 24%,rgba(255,255,255,0) 52%),linear-gradient(0deg,rgba(23,23,22,.94) 0,rgba(23,23,22,.8) 28%,rgba(23,23,22,0) 54%)}
+@keyframes slow-zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-body{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding-top:calc(72px + env(safe-area-inset-top));padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.hero-name{--name:min(17.5svh,38vw);align-self:center;display:flex;flex-direction:row-reverse;align-items:center;gap:calc(var(--name) * .12);writing-mode:horizontal-tb;line-height:1}
+.hero-name span{writing-mode:vertical-rl}
+.name-main{font-size:var(--name);letter-spacing:.06em}
+.name-kana{font-size:max(14px,calc(var(--name) * .13));letter-spacing:.5em}
+.hero-text{color:#fff}
+.hero-copy{font-family:var(--font-heading);font-weight:500;font-size:clamp(22px,7.2vw,32px);line-height:1.4;letter-spacing:.06em}
+.hero-sub{margin-top:8px}
+.hero .button{margin-top:24px}
+@media (max-width:767px) and (max-height:700px){
+  .hero-body{padding-top:calc(64px + env(safe-area-inset-top));gap:16px}
+  .hero-name{--name:15svh}
+  .hero .button{margin-top:16px;min-height:48px}
+}
+@media (max-width:359px){
+  .hero-photo::after{background:linear-gradient(180deg,#fff 0,rgba(255,255,255,.72) 20%,rgba(255,255,255,0) 42%),linear-gradient(0deg,rgba(23,23,22,.94) 0,rgba(23,23,22,.8) 44%,rgba(23,23,22,0) 66%)}
+}
+@media (min-width:768px){
+  .hero-body{max-width:none;padding-top:96px;padding-bottom:64px}
+  .hero-name{--name:min(19svh,24vw)}
+  .hero-copy{font-size:44px}
+}
+@media (min-width:1024px){
+  .hero-photo::after{background:linear-gradient(180deg,#fff 0,rgba(255,255,255,.66) 26%,rgba(255,255,255,0) 60%),linear-gradient(0deg,rgba(23,23,22,.9) 0,rgba(23,23,22,.56) 22%,rgba(23,23,22,0) 46%)}
+  .hero-body{padding:88px 64px 56px}
+  .hero-name{--name:min(23svh,20vw)}
+  .hero-text{display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:40px}
+  .hero-copy{font-size:clamp(40px,4vw,56px)}
+  .hero-text .button{grid-area:1/2/3/3;margin:0}
+}
+
+/* ---------- 選ばれる理由 ---------- */
+.reason-list{display:grid;gap:72px}
+.reason-photo{overflow:hidden;aspect-ratio:3/2;margin-inline:calc(var(--gutter) * -1)}
+.reason-item:nth-child(2) .reason-photo{margin-right:40px}
+.reason-item:nth-child(3) .reason-photo{margin-left:40px}
+.reason-text{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin-top:24px}
+.reason-number{grid-row:1/3;font-family:var(--font-heading);font-size:var(--size-l);line-height:1;padding-right:24px;border-right:1px solid var(--color-line);color:var(--color-text-sub)}
+@media (min-width:768px){
+  .reason-list{grid-template-columns:1fr 1fr;gap:96px 40px}
+  .reason-item .reason-photo,.reason-item:nth-child(n) .reason-photo{margin-inline:0}
+  .reason-item:first-child{grid-column:1/-1}
+  .reason-item:first-child .reason-photo{aspect-ratio:2/1}
+  .reason-item:nth-child(3){margin-top:96px}
+}
+@media (min-width:1024px){
+  .reason-list{gap:120px 64px}
+  .reason-item:first-child{display:grid;grid-template-columns:8fr 4fr;gap:64px;align-items:end}
+  .reason-item:first-child .reason-photo{aspect-ratio:3/2;margin-left:calc((100vw - min(100vw,1100px)) / -2 - 40px)}
+  .reason-item:first-child .reason-text{grid-template-columns:1fr;gap:16px}
+  .reason-item:first-child .reason-number{grid-row:auto;padding:0 0 24px;border-right:0;border-bottom:1px solid var(--color-line)}
+}
+
+/* ---------- 宿と体験の紹介 ---------- */
+.stay-lead{display:grid;grid-template-columns:auto 1fr;gap:40px 24px}
+.stay-lead .sign{grid-row:1/3}
+.stay-lead .section-head{margin-bottom:0;align-self:start}
+.stay-lead h2{font-size:clamp(22px,6.2vw,26px)}
+.stay-photo{grid-column:1/-1;margin-inline:calc(var(--gutter) * -1);aspect-ratio:4/5;overflow:hidden}
+.stay-body{grid-column:1/-1}
+.experience{margin-top:96px}
+.experience-photos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:32px calc(var(--gutter) * -1) 40px}
+.experience-photos div{overflow:hidden;aspect-ratio:3/4}
+.experience-list{border-bottom:1px solid var(--color-line)}
+.experience-list div{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:baseline;padding-block:16px;border-top:1px solid var(--color-line)}
+.experience-list dt{font-family:var(--font-heading);font-weight:500;font-size:18px;line-height:1.6;letter-spacing:.06em}
+.experience-note{margin-top:24px}
+@media (min-width:768px){
+  .stay-lead h2{font-size:var(--size-h2)}
+  .stay-photo{aspect-ratio:4/3;margin-inline:0}
+  .experience-photos{gap:24px;margin-inline:0}
+  .experience-photos div{aspect-ratio:4/3}
+  .experience-list div{grid-template-columns:200px 1fr;padding-block:24px}
+  .experience-list dt{font-size:20px}
+}
+@media (min-width:1024px){
+  .stay-lead{grid-template-columns:5fr auto 4fr;gap:40px 64px;grid-template-rows:auto 1fr}
+  .stay-photo{grid-area:1/1/3/2;aspect-ratio:4/5;margin-left:calc((100vw - min(100vw,1100px)) / -2 - 40px)}
+  .stay-lead .sign{grid-area:1/2/3/3}
+  .stay-lead .section-head{grid-area:1/3}
+  .stay-body{grid-area:2/3;align-self:end}
+  .experience{display:grid;grid-template-columns:4fr 8fr;gap:0 64px;margin-top:120px}
+  .experience-photos{grid-column:1/-1;margin-block:0 64px}
+}
+
+/* ---------- 寒山とジビエの案内：炭火の上に文字を重ねる ---------- */
+.kanzan{padding-top:0;background:var(--color-night);color:#fff;overflow:hidden}
+.kanzan-photo{position:relative;height:110vw;isolation:isolate}
+.kanzan-photo img{background:var(--color-night)}
+.kanzan-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--color-night) 0,rgba(23,23,22,0) 40%)}
+.kanzan .container{position:relative;margin-top:-104px}
+.kanzan .sign{margin-bottom:40px}
+.kanzan .section-head{margin-bottom:24px}
+.kanzan-list{margin-top:40px;border-bottom:1px solid var(--color-line-dark)}
+.kanzan-list div{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:baseline;padding-block:16px;border-top:1px solid var(--color-line-dark)}
+.kanzan-list dt{font-family:var(--font-heading);font-weight:500;font-size:18px;letter-spacing:.06em}
+.kanzan-list dd{color:var(--color-on-dark-sub)}
+@media (min-width:768px){.kanzan-photo{height:72vw}}
+@media (min-width:1024px){
+  .kanzan{display:flex;align-items:center;min-height:min(100vh,880px);padding-block:var(--section)}
+  .kanzan-photo{position:absolute;inset:0 0 0 44%;height:auto}
+  .kanzan-photo::after{background:linear-gradient(90deg,var(--color-night) 0,rgba(23,23,22,0) 40%)}
+  .kanzan .container{display:grid;grid-template-columns:auto 420px;gap:64px;align-items:start;justify-content:start;margin-block:0}
+  .kanzan .sign{margin:0}
+}
+
+/* ---------- ふるさと納税と問い合わせの案内 ---------- */
+.ways{display:grid;gap:56px}
+.way{padding-top:24px;border-top:1px solid var(--color-ink)}
+.way h3{margin-bottom:16px}
+.way .button{margin-top:24px}
+@media (min-width:768px){.ways{grid-template-columns:1fr 1fr;gap:40px}}
+@media (min-width:1024px){.ways{gap:64px}}
+
+/* ---------- アクセス ---------- */
+.access-grid{display:grid;gap:40px}
+.info-list{border-bottom:1px solid var(--color-line)}
+.info-list div{padding-block:16px;border-top:1px solid var(--color-line)}
+.info-list dt{color:var(--color-text-sub)}
+.info-list a{display:inline-flex;align-items:center;min-height:44px;margin-block:-8px;text-underline-offset:4px;text-decoration-thickness:1px}
+.access-map{display:block;width:calc(100% + var(--gutter) * 2);margin-inline:calc(var(--gutter) * -1);height:400px;border:0;background:var(--color-line)}
+.map-link{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;text-underline-offset:4px}
+@media (min-width:768px){.access-map{width:100%;margin-inline:0;height:480px}}
+@media (min-width:1024px){.access-grid{grid-template-columns:4fr 8fr;gap:64px}}
+
+/* ---------- よくある質問 ---------- */
+.faq-list{border-top:1px solid var(--color-line-dark)}
+.faq-item{border-bottom:1px solid var(--color-line-dark)}
+.faq-button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:80px;padding:16px 0;border:0;background:none;color:inherit;font:500 18px/1.6 var(--font-heading);letter-spacing:0;text-align:left;cursor:pointer}
+.faq-mark{position:relative;flex:none;width:24px;height:24px}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;left:4px;top:11px;width:16px;height:1px;background:currentColor;transition:transform .3s}
+.faq-mark::after{transform:rotate(90deg)}
+.faq-button[aria-expanded="true"] .faq-mark::after{transform:none}
+.faq-answer{padding:0 40px 24px 0;color:var(--color-on-dark-sub)}
+@media (min-width:768px){.faq-button{font-size:20px}}
+@media (min-width:1024px){.faq-grid{display:grid;grid-template-columns:5fr 7fr;gap:40px}}
+
+/* ---------- 最終CTA ---------- */
+.final{isolation:isolate;display:flex;align-items:center;min-height:640px;background:var(--color-ink);color:#fff;overflow:hidden}
+.final-photo{position:absolute;inset:0;z-index:-1}
+.final-photo img{object-position:50% 60%}
+.final-photo::after{content:"";position:absolute;inset:0;background:rgba(23,23,22,.56)}
+.final .sub-label{color:#fff}
+.final-copy{margin-bottom:24px;font-size:clamp(28px,8.8vw,40px)}
+.final-lead{margin-bottom:40px}
+.final .button{min-height:72px;font-size:18px}
+@media (min-width:768px){.final{min-height:720px;text-align:center}.final-copy{font-size:var(--size-xl)}.final .button{min-width:400px}}
+
+/* ---------- フッター ---------- */
+.site-footer{padding-block:64px 40px;background:var(--color-ink);color:#fff}
+.footer-name{margin-bottom:16px;font-family:var(--font-heading);font-weight:500;font-size:32px;letter-spacing:.2em}
+.site-footer address a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;text-decoration-thickness:1px}
+.footer-note{margin-top:24px;font-size:14px;color:var(--color-on-dark-sub)}
+.footer-credit{margin-top:40px;padding-top:16px;border-top:1px solid var(--color-line-dark);font-size:var(--size-note);color:var(--color-on-dark-sub)}
+
+/* ---------- スマホ固定バー ---------- */
+.mail-bar{position:fixed;inset:auto 0 0;z-index:10;display:flex;align-items:center;justify-content:center;height:calc(var(--bar) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--color-accent);color:#fff;font-weight:500;letter-spacing:.12em;text-decoration:none;visibility:hidden;transform:translateY(100%);transition:transform .3s,visibility .3s}
+.mail-bar.is-visible{visibility:visible;transform:none}
+.mail-bar:focus-visible{outline-offset:-6px}
+@media (max-width:767px){body{padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom));background:var(--color-ink)}}
+@media (min-width:768px){.mail-bar{display:none}}
+
+/* ---------- フェードイン ---------- */
+.js .fade{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--delay,0s)}
+.js .fade.is-shown{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .fade{opacity:1;transform:none;transition:none}
+  .hero-photo img{animation:none}
+  .mail-bar,.button,.faq-mark::after{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container">
+    <p class="brand">拾得</p>
+    <a class="header-mail" href="mailto:jittoku.inn@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%83%BB%E4%BD%93%E9%A8%93%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero" aria-label="拾得の紹介">
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1508515563470-8b143ce8087d?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.8&amp;fp-y=0.42&amp;fp-z=1.6"
+        srcset="https://images.unsplash.com/photo-1508515563470-8b143ce8087d?q=80&amp;w=800&amp;h=500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.8&amp;fp-y=0.42&amp;fp-z=1.6 800w, https://images.unsplash.com/photo-1508515563470-8b143ce8087d?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.8&amp;fp-y=0.42&amp;fp-z=1.6 1600w"
+        sizes="(max-aspect-ratio:8/5) 160vh, 100vw" width="1600" height="1000" loading="eager" fetchpriority="high"
+        alt="朝霧に包まれた里山と、色づきはじめた木々"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1526415480757-aaff8e7a3882?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container hero-body">
+      <h1 class="hero-name"><span class="name-main">拾得</span><span class="name-kana">じっとく</span></h1>
+      <div class="hero-text">
+        <p class="hero-copy"><span class="phrase">山を食べて、</span><span class="phrase">山に眠る。</span><br><span class="phrase">舞鶴、猟師の宿。</span></p>
+        <p class="hero-sub"><span class="phrase">舞鶴市西方寺の農家民宿。</span><span class="phrase">猟師の清水祐輔が、夫婦で営んでいます。</span></p>
+        <a class="button" href="mailto:jittoku.inn@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%83%BB%E4%BD%93%E9%A8%93%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-white" aria-labelledby="reason-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">REASON</p>
+        <h2 id="reason-title"><span class="phrase">山を知る人の家に、</span><span class="phrase">泊まるということ。</span></h2>
+      </div>
+      <div class="reason-list">
+        <article class="reason-item">
+          <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1529923762146-216d5f67e57d?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.42&amp;fp-z=1"
+        srcset="https://images.unsplash.com/photo-1529923762146-216d5f67e57d?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.42&amp;fp-z=1 800w, https://images.unsplash.com/photo-1529923762146-216d5f67e57d?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.42&amp;fp-z=1 1600w"
+        sizes="(min-width:1024px) 62vw, 100vw" width="1600" height="1067" loading="lazy"
+        alt="朝霧の差しこむ、蔦のからまる深い森"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1579258316996-6ee32c0bf045?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'"></div>
+          <div class="reason-text fade" style="--delay:.1s">
+            <span class="reason-number">01</span>
+            <h3><span class="phrase">宿主は、</span><span class="phrase">山を歩く猟師</span></h3>
+            <p>迎えるのは、猟師の清水祐輔です。拾得と寒山を、夫婦で営んでいます。京都府の公式メディアCO-KYOTOでも紹介されました。</p>
+          </div>
+        </article>
+        <article class="reason-item">
+          <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1564346208974-bbc1ea06019a?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6&amp;fp-z=1"
+        srcset="https://images.unsplash.com/photo-1564346208974-bbc1ea06019a?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6&amp;fp-z=1 800w, https://images.unsplash.com/photo-1564346208974-bbc1ea06019a?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6&amp;fp-z=1 1200w"
+        sizes="(min-width:1180px) 520px, (min-width:768px) 46vw, 90vw" width="1200" height="800" loading="lazy"
+        alt="網の下で赤く燃える炭火"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1511138536578-d0ebc5578d7d?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'"></div>
+          <div class="reason-text fade" style="--delay:.1s">
+            <span class="reason-number">02</span>
+            <h3><span class="phrase">肉の処理まで、</span><span class="phrase">自分たちの手で</span></h3>
+            <p>宿のほかに、獣肉処理施設「寒山」を営んでいます。鹿肉辣油など、ジビエの加工品も作っています。</p>
+          </div>
+        </article>
+        <article class="reason-item">
+          <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1420745981456-b95fe23f5753?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1"
+        srcset="https://images.unsplash.com/photo-1420745981456-b95fe23f5753?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1 800w, https://images.unsplash.com/photo-1420745981456-b95fe23f5753?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1 1200w"
+        sizes="(min-width:1180px) 520px, (min-width:768px) 46vw, 90vw" width="1200" height="800" loading="lazy"
+        alt="見上げた竹林と、差しこむ木漏れ日"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1579258316996-6ee32c0bf045?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'"></div>
+          <div class="reason-text fade" style="--delay:.1s">
+            <span class="reason-number">03</span>
+            <h3><span class="phrase">狩猟も里山も、</span><span class="phrase">泊まって体験</span></h3>
+            <p>狩猟体験や里山体験の宿泊プランがあります。ふるさと納税の返礼品としても、出品しています。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿と体験の紹介 -->
+  <section class="section section-mist" aria-labelledby="stay-title">
+    <div class="container">
+      <div class="stay-lead">
+        <p class="sign fade" aria-hidden="true">拾得</p>
+        <div class="section-head fade">
+        <p class="sub-label" lang="en">STAY</p>
+        <h2 id="stay-title"><span class="phrase">里山と食卓を</span><span class="phrase">結わう宿。</span></h2>
+      </div>
+        <div class="stay-photo fade"><img src="https://images.unsplash.com/photo-1564826240242-b2472434ab94?q=80&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.66&amp;fp-z=1.25"
+        srcset="https://images.unsplash.com/photo-1564826240242-b2472434ab94?q=80&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.66&amp;fp-z=1.25 800w, https://images.unsplash.com/photo-1564826240242-b2472434ab94?q=80&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.66&amp;fp-z=1.25 1200w"
+        sizes="(min-width:1024px) 48vw, 100vw" width="1200" height="1500" loading="lazy"
+        alt="板の間に落ちる、格子窓の光"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1581886996016-80186c7c8ef1?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'"></div>
+        <p class="stay-body fade">拾得は、西方寺という集落にあります。<br>狩猟採集と田畑の暮らしを、営む宿です。<br>湯を沸かすのは、薪のボイラー。<br>里山の一日に、そのまま混ざってください。</p>
+      </div>
+      <div class="experience">
+        <div class="experience-photos">
+          <div class="fade"><img src="https://images.unsplash.com/photo-1580534510745-5c753903769c?q=80&amp;w=1000&amp;h=750&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.36&amp;fp-z=1.5"
+        srcset="https://images.unsplash.com/photo-1580534510745-5c753903769c?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.36&amp;fp-z=1.5 800w, https://images.unsplash.com/photo-1580534510745-5c753903769c?q=80&amp;w=1000&amp;h=750&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.36&amp;fp-z=1.5 1000w"
+        sizes="(min-width:1180px) 500px, (min-width:768px) 46vw, 68vw" width="1000" height="750" loading="lazy"
+        alt="里山の稜線と、その手前に茂る木立"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1420745981456-b95fe23f5753?q=80&amp;w=1000&amp;auto=format&amp;fit=crop'"></div>
+          <div class="fade" style="--delay:.1s"><img src="https://images.unsplash.com/photo-1581886996016-80186c7c8ef1?q=80&amp;w=1000&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1581886996016-80186c7c8ef1?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1581886996016-80186c7c8ef1?q=80&amp;w=1000&amp;auto=format&amp;fit=crop 1000w"
+        sizes="(min-width:1180px) 500px, (min-width:768px) 46vw, 68vw" width="1000" height="750" loading="lazy"
+        alt="割って積み上げた、たくさんの薪"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1511138536578-d0ebc5578d7d?q=80&amp;w=1000&amp;auto=format&amp;fit=crop'"></div>
+        </div>
+        <div class="section-head fade">
+          <p class="sub-label" lang="en">EXPERIENCE</p>
+          <h3><span class="phrase">獣道を探し、</span><span class="phrase">薪を割る。</span></h3>
+        </div>
+        <div>
+          <dl class="experience-list fade">
+            <div><dt>罠猟</dt><dd>鹿や猪の獣道を探し、罠をかける。</dd></div>
+            <div><dt>精肉</dt><dd>熟成した枝肉を、<span class="phrase">部位ごとに分ける。</span></dd></div>
+            <div><dt>かまど炊飯</dt><dd>薪に火をつけ、羽釜でお米を炊く。</dd></div>
+            <div><dt>薪割り</dt><dd>かまどとボイラーの薪を、自分で割る。</dd></div>
+            <div><dt>田畑</dt><dd>種まきや収穫を、<span class="phrase">季節に合わせて。</span></dd></div>
+          </dl>
+          <p class="experience-note fade">体験の内容や時期は、メールでおたずねください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 寒山とジビエの案内 -->
+  <section class="section kanzan" aria-labelledby="kanzan-title">
+    <div class="kanzan-photo"><img src="https://images.unsplash.com/photo-1511138536578-d0ebc5578d7d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1511138536578-d0ebc5578d7d?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1511138536578-d0ebc5578d7d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(min-width:1024px) 60vw, 110vw" width="1600" height="1600" loading="lazy"
+        alt="暗がりのなかで、静かに燃える薪の火"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1564346208974-bbc1ea06019a?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container">
+      <p class="sign fade" aria-hidden="true">寒山</p>
+      <div>
+        <div class="section-head fade">
+        <p class="sub-label" lang="en">GIBIER</p>
+        <h2 id="kanzan-title"><span class="phrase">山の命を、</span><span class="phrase">食卓まで届ける。</span></h2>
+      </div>
+        <p class="fade">寒山は、鹿と猪を専門にする獣肉処理施設です。罠にかかった獣を解体し、熟成させ、肉に分けます。</p>
+        <dl class="kanzan-list fade">
+            <div><dt>鹿肉</dt><dd>ロース、モモ、ミンチ</dd></div>
+            <div><dt>加工品</dt><dd>鹿肉辣油、鹿肉味噌</dd></div>
+            <div><dt>通販</dt><dd>ご自宅への発送もしています</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ふるさと納税と問い合わせの案内 -->
+  <section class="section section-white" aria-labelledby="ways-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">HOW TO</p>
+        <h2 id="ways-title"><span class="phrase">舞鶴の山へ、</span><span class="phrase">入口はふたつ。</span></h2>
+      </div>
+      <div class="ways">
+        <div class="way fade">
+          <h3>メールで問い合わせる</h3>
+          <p>宿泊も体験もジビエも、窓口はひとつです。泊まりたい日と人数、気になる体験をお書きください。</p>
+          <a class="button" href="mailto:jittoku.inn@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%83%BB%E4%BD%93%E9%A8%93%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+        </div>
+        <div class="way fade" style="--delay:.1s">
+          <h3>ふるさと納税で申し込む</h3>
+          <p>舞鶴市の返礼品に、拾得の宿泊プランがあります。狩猟体験か里山体験を、寄付を通じて選べます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-mist" aria-labelledby="access-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">ACCESS</p>
+        <h2 id="access-title"><span class="phrase">舞鶴の山あい、</span><span class="phrase">西方寺の集落へ。</span></h2>
+      </div>
+      <div class="access-grid fade">
+        <div>
+          <dl class="info-list">
+            <div><dt>所在地</dt><dd>〒624-0118<br>京都府舞鶴市西方寺780</dd></div>
+            <div><dt>メール</dt><dd><a href="mailto:jittoku.inn@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%83%BB%E4%BD%93%E9%A8%93%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">jittoku.inn@gmail.com</a></dd></div>
+          </dl>
+          <a class="map-link" href="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E8%88%9E%E9%B6%B4%E5%B8%82%E8%A5%BF%E6%96%B9%E5%AF%BA780+%E6%8B%BE%E5%BE%97" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+        </div>
+        <iframe class="access-map" src="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E8%88%9E%E9%B6%B4%E5%B8%82%E8%A5%BF%E6%96%B9%E5%AF%BA780+%E6%8B%BE%E5%BE%97&amp;output=embed" title="拾得（京都府舞鶴市西方寺780）の地図" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-ink" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">QUESTION</p>
+        <h2 id="faq-title"><span class="phrase">山へ入る前に、</span><span class="phrase">知りたいこと。</span></h2>
+      </div>
+      <div class="faq-list fade">
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればいいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>まずはメールでお問い合わせください。希望の日と人数があると、話が早く進みます。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-2">ふるさと納税でも申し込めますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>はい、申し込めます。狩猟体験や里山体験の宿泊プランを、返礼品に出品しているためです。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-3">ジビエの通販はありますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>はい、あります。寒山で処理した鹿肉や、鹿肉辣油などの加工品を扱っています。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-4">どんな体験ができますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-4"><p>狩猟体験と里山体験です。罠猟のほか、かまど炊飯や薪割り、田畑の仕事があります。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="section final" aria-labelledby="final-title">
+    <div class="final-photo"><img src="https://images.unsplash.com/photo-1526415480757-aaff8e7a3882?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1526415480757-aaff8e7a3882?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1526415480757-aaff8e7a3882?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="100vw" width="1600" height="2399" loading="lazy"
+        alt="霧のなか、山の奥へ続く一本道"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1508515563470-8b143ce8087d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container fade">
+      <p class="sub-label" lang="en">CONTACT</p>
+      <h2 class="final-copy" id="final-title"><span class="phrase">山を食べて、</span><span class="phrase">山に眠る。</span><br><span class="phrase">舞鶴、猟師の宿。</span></h2>
+      <p class="final-lead">泊まりたい日が決まる前でも、どうぞ。</p>
+      <a class="button" href="mailto:jittoku.inn@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%83%BB%E4%BD%93%E9%A8%93%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">拾得</p>
+    <address>
+      〒624-0118 <span class="phrase">京都府舞鶴市西方寺780</span><br>
+      <a href="mailto:jittoku.inn@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%83%BB%E4%BD%93%E9%A8%93%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">jittoku.inn@gmail.com</a>
+    </address>
+    <p class="footer-note">このサイトは拾得の紹介ページです。<span class="phrase">写真はイメージです。</span></p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ固定バー -->
+<a class="mail-bar" id="mail-bar" href="mailto:jittoku.inn@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%83%BB%E4%BD%93%E9%A8%93%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+
+<script>
+(function(){
+  // よくある質問：JavaScriptが動くときだけ閉じておく
+  document.querySelectorAll('.faq-button').forEach(function(button){
+    var answer=document.getElementById(button.getAttribute('aria-controls'));
+    function set(open){button.setAttribute('aria-expanded',open);answer.hidden=!open}
+    set(false);
+    button.addEventListener('click',function(){set(answer.hidden)});
+  });
+  var fades=document.querySelectorAll('.fade'),bar=document.getElementById('mail-bar');
+  if(!('IntersectionObserver' in window)){
+    fades.forEach(function(el){el.classList.add('is-shown')});
+    bar.classList.add('is-visible');
+    return;
+  }
+  // スクロールに合わせたフェードイン
+  var fadeObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){entry.target.classList.add('is-shown');fadeObserver.unobserve(entry.target)}
+    });
+  },{rootMargin:'0px 0px -8% 0px'});
+  fades.forEach(function(el){fadeObserver.observe(el)});
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function(entries){
+    bar.classList.toggle('is-visible',!entries[entries.length-1].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
